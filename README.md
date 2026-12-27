@@ -24,10 +24,6 @@ Rather than simply watching the celebrations, players actively participate in th
 
 ## ✨ Key Features
 
-### 🧑 Character Selection
-- Choose a boy or girl character.
-- Explore the festival environment as your selected character.
-
 ### 🚶 2D Character Movement
 - Move using WASD or arrow keys.
 - Mobile-friendly touch controls.
